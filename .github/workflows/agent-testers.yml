@@ -561,7 +561,7 @@ jobs:
     timeout-minutes: 120
     strategy:
       fail-fast: false
-      max-parallel: 10   # model usage: see "Costs and limits" in the README
+      max-parallel: 20   # model usage: see "Costs and limits" in the README
       matrix:
         include: ${{ fromJSON(needs.plan.outputs.web) }}
     steps:
