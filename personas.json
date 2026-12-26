@@ -741,5 +741,368 @@
       "emulate": "Galaxy S5",
       "theme": "light"
     }
+  },
+  {
+    "id": "app-worker",
+    "platform": "android",
+    "profile": "Restaurant worker in Najaf, 24, weak phone skills, gives up quickly. Reads Arabic only.",
+    "goal": "Search the jobs tab for a restaurant job with everyday words, open it, press apply as a guest and judge what happens. Stay a guest: open the login and sign-up screens and look, never submit.",
+    "locale": "ar-IQ",
+    "geo": [
+      32.0,
+      44.33
+    ],
+    "device": {
+      "name": "Pixel 4, Android 11",
+      "profile": "pixel_4",
+      "android_api": 30,
+      "font_scale": 1.0,
+      "theme": "light"
+    }
+  },
+  {
+    "id": "app-owner",
+    "platform": "android",
+    "profile": "Restaurant owner in Najaf, 45, busy, wants the price first. Reads Arabic only.",
+    "goal": "Find how to post a vacancy and what it costs, up to the empty sign-up form for an employer. Stay a guest: open the login and sign-up screens and look, never submit.",
+    "locale": "ar-IQ",
+    "geo": [
+      32.0,
+      44.33
+    ],
+    "device": {
+      "name": "Pixel 7, Android 14",
+      "profile": "pixel_7",
+      "android_api": 34,
+      "font_scale": 1.0,
+      "theme": "light"
+    }
+  },
+  {
+    "id": "app-driver",
+    "platform": "android",
+    "profile": "Delivery driver, 29, one hand, in the sun. Reads Arabic only.",
+    "goal": "Search and filter jobs with Iraqi words, combine filters, clear them, and judge empty results. Stay a guest: open the login and sign-up screens and look, never submit.",
+    "locale": "ar-IQ",
+    "geo": [
+      32.0,
+      44.33
+    ],
+    "device": {
+      "name": "Small phone, Android 10",
+      "profile": "Nexus 5X",
+      "android_api": 29,
+      "font_scale": 1.15,
+      "theme": "light"
+    }
+  },
+  {
+    "id": "app-teacher",
+    "platform": "android",
+    "profile": "Private tutor, 33, careful reader. Reads Arabic only.",
+    "goal": "Find where a tutor posts a service ad and what it costs, compare tradespeople with workers. Stay a guest: open the login and sign-up screens and look, never submit.",
+    "locale": "ar-IQ",
+    "geo": [
+      32.0,
+      44.33
+    ],
+    "device": {
+      "name": "Pixel 6, Android 13",
+      "profile": "pixel_6",
+      "android_api": 33,
+      "font_scale": 1.0,
+      "theme": "light"
+    }
+  },
+  {
+    "id": "app-builder",
+    "platform": "android",
+    "profile": "Construction worker, 41, reads slowly. Reads Arabic only.",
+    "goal": "Open the trades tab, switch between tradespeople and workers, then find how to post his own free ad. Stay a guest: open the login and sign-up screens and look, never submit.",
+    "locale": "ar-IQ",
+    "geo": [
+      32.0,
+      44.33
+    ],
+    "device": {
+      "name": "Small phone, Android 11, big text",
+      "profile": "Nexus 5",
+      "android_api": 30,
+      "font_scale": 1.3,
+      "theme": "light"
+    }
+  },
+  {
+    "id": "app-plumber",
+    "platform": "android",
+    "profile": "Plumber in Kufa, 38, colour-blind. Reads Arabic only.",
+    "goal": "Use the area and trade filters, open one profile, and check that nothing depends on colour alone. Stay a guest: open the login and sign-up screens and look, never submit.",
+    "locale": "ar-IQ",
+    "geo": [
+      32.0,
+      44.33
+    ],
+    "device": {
+      "name": "Pixel 3a, Android 12",
+      "profile": "pixel_3a",
+      "android_api": 31,
+      "font_scale": 1.15,
+      "theme": "light",
+      "color_filter": "deuteranopia"
+    }
+  },
+  {
+    "id": "app-graduate",
+    "platform": "android",
+    "profile": "Fresh graduate, 23, good phone skills, sceptical. Reads Arabic only.",
+    "goal": "Open every job, check that details are complete and consistent, and look for proof that companies are real. Stay a guest: open the login and sign-up screens and look, never submit.",
+    "locale": "ar-IQ",
+    "geo": [
+      32.0,
+      44.33
+    ],
+    "device": {
+      "name": "Pixel 8, Android 15",
+      "profile": "pixel_8",
+      "android_api": 35,
+      "font_scale": 1.0,
+      "theme": "light"
+    }
+  },
+  {
+    "id": "app-salon",
+    "platform": "android",
+    "profile": "Beauty salon owner, 36, little patience for reading. Reads Arabic only.",
+    "goal": "Find out how applicants would reach her and what happens after the first free ad. Stay a guest: open the login and sign-up screens and look, never submit.",
+    "locale": "ar-IQ",
+    "geo": [
+      32.0,
+      44.33
+    ],
+    "device": {
+      "name": "Pixel 5, Android 12",
+      "profile": "pixel_5",
+      "android_api": 31,
+      "font_scale": 1.15,
+      "theme": "light"
+    }
+  },
+  {
+    "id": "app-mall",
+    "platform": "android",
+    "profile": "Store manager with three branches, 40. Reads Arabic only.",
+    "goal": "Look for the packages for several ads, monthly and yearly, and note whatever is missing or contradictory about price. Stay a guest: open the login and sign-up screens and look, never submit.",
+    "locale": "ar-IQ",
+    "geo": [
+      32.0,
+      44.33
+    ],
+    "device": {
+      "name": "Pixel 7, Android 13",
+      "profile": "pixel_7",
+      "android_api": 33,
+      "font_scale": 1.0,
+      "theme": "light"
+    }
+  },
+  {
+    "id": "app-father",
+    "platform": "android",
+    "profile": "Father, 58, weak eyesight, 200% text. Reads Arabic only.",
+    "goal": "Visit every tab, one job and the sign-up form: report cut text, hidden buttons and words he does not understand. Stay a guest: open the login and sign-up screens and look, never submit.",
+    "locale": "ar-IQ",
+    "geo": [
+      32.0,
+      44.33
+    ],
+    "device": {
+      "name": "Pixel 7, Android 14, 200% font",
+      "profile": "pixel_7",
+      "android_api": 34,
+      "font_scale": 2.0,
+      "theme": "light",
+      "increase_contrast": true
+    }
+  },
+  {
+    "id": "app-night",
+    "platform": "android",
+    "profile": "Pharmacy assistant, 27, phone always in dark mode. Reads Arabic only.",
+    "goal": "Visit every tab, a job, a company, a profile, login and sign-up: look for unreadable text, status bar and keyboard colour faults. Stay a guest: open the login and sign-up screens and look, never submit.",
+    "locale": "ar-IQ",
+    "geo": [
+      32.0,
+      44.33
+    ],
+    "device": {
+      "name": "Pixel 5, Android 12, dark mode",
+      "profile": "pixel_5",
+      "android_api": 31,
+      "font_scale": 1.0,
+      "theme": "dark"
+    }
+  },
+  {
+    "id": "app-badnet",
+    "platform": "android",
+    "profile": "Taxi driver, 35, weak mobile internet. Reads Arabic only.",
+    "goal": "Open every tab and several jobs on the bad network, use pull to refresh and retry, and report endless loading, blank screens and lost state. Stay a guest: open the login and sign-up screens and look, never submit.",
+    "locale": "ar-IQ",
+    "geo": [
+      32.0,
+      44.33
+    ],
+    "device": {
+      "name": "Pixel 4, Android 11, bad network",
+      "profile": "pixel_4",
+      "android_api": 30,
+      "font_scale": 1.0,
+      "theme": "light",
+      "network": "flaky"
+    }
+  },
+  {
+    "id": "app-tablet",
+    "platform": "android",
+    "profile": "Clinic secretary, 30, uses the office tablet. Reads Arabic only.",
+    "goal": "Visit every screen a guest can open and report stretched, empty or misaligned layouts. Stay a guest: open the login and sign-up screens and look, never submit.",
+    "locale": "ar-IQ",
+    "geo": [
+      32.0,
+      44.33
+    ],
+    "device": {
+      "name": "Pixel Tablet, Android 14",
+      "profile": "pixel_tablet",
+      "android_api": 34,
+      "font_scale": 1.0,
+      "theme": "light"
+    }
+  },
+  {
+    "id": "app-karbala",
+    "platform": "android",
+    "profile": "Cook from Karbala, 30, not from Najaf. Reads Arabic only.",
+    "goal": "Find out whether the app serves people outside Najaf and whether he may sign up now. Stay a guest: open the login and sign-up screens and look, never submit.",
+    "locale": "ar-IQ",
+    "geo": [
+      32.616,
+      44.024
+    ],
+    "device": {
+      "name": "Pixel 6, Android 14",
+      "profile": "pixel_6",
+      "android_api": 34,
+      "font_scale": 1.0,
+      "theme": "light"
+    }
+  },
+  {
+    "id": "app-privacy",
+    "platform": "android",
+    "profile": "Accountant, 35, careful about her data. Reads Arabic only.",
+    "goal": "Read the terms and privacy policy fully inside the app, check them against what the screens say about price and data, and see which permissions the app asks for and when. Stay a guest: open the login and sign-up screens and look, never submit.",
+    "locale": "ar-IQ",
+    "geo": [
+      32.0,
+      44.33
+    ],
+    "device": {
+      "name": "Pixel 8, Android 14",
+      "profile": "pixel_8",
+      "android_api": 34,
+      "font_scale": 1.0,
+      "theme": "light"
+    }
+  },
+  {
+    "id": "app-back",
+    "platform": "android",
+    "profile": "Impatient 19-year-old adult, taps quickly. Reads Arabic only.",
+    "goal": "Tap every button and tab once, use the system back button and app switching often, and report wrong destinations, lost state, double pages and the app closing by surprise. Stay a guest: open the login and sign-up screens and look, never submit.",
+    "locale": "ar-IQ",
+    "geo": [
+      32.0,
+      44.33
+    ],
+    "device": {
+      "name": "Pixel 3a, Android 11",
+      "profile": "pixel_3a",
+      "android_api": 30,
+      "font_scale": 1.0,
+      "theme": "light"
+    }
+  },
+  {
+    "id": "app-guard",
+    "platform": "android",
+    "profile": "Retired guard, 62, shaky hands. Reads Arabic only.",
+    "goal": "Check that buttons are large and well apart on every tab, a job, login and sign-up, and that nothing covers the content. Stay a guest: open the login and sign-up screens and look, never submit.",
+    "locale": "ar-IQ",
+    "geo": [
+      32.0,
+      44.33
+    ],
+    "device": {
+      "name": "Pixel 4, Android 12, large text",
+      "profile": "pixel_4",
+      "android_api": 31,
+      "font_scale": 1.5,
+      "theme": "light"
+    }
+  },
+  {
+    "id": "app-company",
+    "platform": "android",
+    "profile": "Human resources officer of a clinic, 34. Reads Arabic only.",
+    "goal": "Open the companies page and each company, compare company data with its jobs, and look for how a company gets the verified badge. Stay a guest: open the login and sign-up screens and look, never submit.",
+    "locale": "ar-IQ",
+    "geo": [
+      32.0,
+      44.33
+    ],
+    "device": {
+      "name": "Pixel 7, Android 15",
+      "profile": "pixel_7",
+      "android_api": 35,
+      "font_scale": 1.15,
+      "theme": "light"
+    }
+  },
+  {
+    "id": "app-sharer",
+    "platform": "android",
+    "profile": "Runs a neighbourhood jobs group, 28. Reads Arabic only.",
+    "goal": "Try share and save on several jobs without sending anything, go back and forth, and see how saving works for a guest. Stay a guest: open the login and sign-up screens and look, never submit.",
+    "locale": "ar-IQ",
+    "geo": [
+      32.0,
+      44.33
+    ],
+    "device": {
+      "name": "Small phone, Android 12",
+      "profile": "Nexus 5X",
+      "android_api": 31,
+      "font_scale": 1.0,
+      "theme": "light"
+    }
+  },
+  {
+    "id": "app-keyboard",
+    "platform": "android",
+    "profile": "Shop assistant, 26, small phone. Reads Arabic only.",
+    "goal": "Open login, forgotten password and both kinds of sign-up, tap into each field without typing real data, and report fields or buttons hidden by the keyboard and unclear labels. Stay a guest: open the login and sign-up screens and look, never submit.",
+    "locale": "ar-IQ",
+    "geo": [
+      32.0,
+      44.33
+    ],
+    "device": {
+      "name": "Small phone, Android 14",
+      "profile": "Nexus 5",
+      "android_api": 34,
+      "font_scale": 1.0,
+      "theme": "light"
+    }
   }
 ]
